@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Image produit">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#243044"/>
+      <stop offset="100%" style="stop-color:#1a2332"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <rect x="120" y="100" width="160" height="100" rx="12" fill="none" stroke="#3d8bfd" stroke-width="2" opacity="0.5"/>
+  <circle cx="160" cy="135" r="12" fill="#3d8bfd" opacity="0.4"/>
+  <path d="M140 175 L180 145 L220 165 L260 125" stroke="#5ba3ff" stroke-width="2" fill="none" opacity="0.5"/>
+  <text x="200" y="240" text-anchor="middle" fill="#8b9cb3" font-family="system-ui,sans-serif" font-size="14">Nk Shop</text>
+</svg>
