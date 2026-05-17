@@ -33,7 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['add_cart'])) {
         $_SESSION['flash_error'] = 'Ce produit est en rupture de stock.';
     } else {
         $qty = min($qty, $stock);
-        $_SESSION['cart'] ??= [];
+        $_SESSION['cart'] = $_SESSION['cart'] ?? [];
         $prev = (int) ($_SESSION['cart'][$id] ?? 0);
         $_SESSION['cart'][$id] = min($stock, $prev + $qty);
         $_SESSION['flash_success'] = 'Produit ajouté au panier.';

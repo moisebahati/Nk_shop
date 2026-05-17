@@ -12,12 +12,15 @@ $pageTitle = $pageTitle ?? 'Administration';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= e($pageTitle) ?> — Nk Shop Admin</title>
+    <link rel="icon" href="<?= e(nkshop_asset('images/logo.png')) ?>" type="image/png">
     <link rel="stylesheet" href="<?= e(nkshop_asset('css/style.css')) ?>">
 </head>
 <body class="admin-body">
 <header class="admin-header">
     <div class="container admin-header-inner">
-        <strong>Nk Shop Admin</strong>
+        <a class="logo" href="<?= e(nkshop_base_url('admin/dashboard.php')) ?>">
+            <img src="<?= e(nkshop_asset('images/logo.png')) ?>" alt="NK shop — Administration" width="160" height="80">
+        </a>
         <nav class="admin-nav">
             <a href="<?= e(nkshop_base_url('admin/dashboard.php')) ?>">Tableau de bord</a>
             <a href="<?= e(nkshop_base_url('admin/produits.php')) ?>">Produits</a>

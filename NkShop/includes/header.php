@@ -10,12 +10,15 @@ $pageTitle = $pageTitle ?? 'Nk Shop';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= e($pageTitle) ?> — Nk Shop</title>
+    <link rel="icon" href="<?= e(nkshop_asset('images/logo.png')) ?>" type="image/png">
     <link rel="stylesheet" href="<?= e(nkshop_asset('css/style.css')) ?>">
 </head>
 <body>
 <header class="site-header">
     <div class="container header-inner">
-        <a class="logo" href="<?= e(nkshop_base_url('index.php')) ?>">Nk Shop</a>
+        <a class="logo" href="<?= e(nkshop_base_url('index.php')) ?>">
+            <img src="<?= e(nkshop_asset('images/logo.png')) ?>" alt="NK shop — Électronique &amp; gadgets" width="160" height="80">
+        </a>
         <button type="button" class="nav-toggle" aria-label="Menu">☰</button>
         <nav class="main-nav">
             <a href="<?= e(nkshop_base_url('index.php')) ?>">Accueil</a>

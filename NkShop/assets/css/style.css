@@ -73,13 +73,23 @@ img {
 }
 
 .logo {
-    font-weight: 700;
-    font-size: 1.25rem;
-    color: var(--text);
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius);
+    background: #fff;
+    line-height: 0;
 }
 
 .logo:hover {
-    color: var(--accent-hover);
+    opacity: 0.92;
+}
+
+.logo img {
+    height: 52px;
+    width: auto;
+    max-width: 160px;
+    object-fit: contain;
 }
 
 .main-nav {
@@ -119,6 +129,11 @@ img {
 
     .main-nav.is-open {
         display: flex;
+    }
+
+    .logo img {
+        height: 44px;
+        max-width: 130px;
     }
 }
 
